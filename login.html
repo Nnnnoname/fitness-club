@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Импульс</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Импульс</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="site-nav__link">Главная</a>
+      <a href="catalog.html" class="site-nav__link">Тренировки</a>
+      <a href="register.html" class="site-nav__link">Регистрация</a>
+      <a href="login.html" class="site-nav__link is-active">Вход</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-form">
+      <h1 class="auth-form__title">Вход</h1>
+      <p class="auth-form__subtitle">Войдите в личный кабинет, чтобы управлять тренировками.</p>
+
+      <form id="login-form" novalidate>
+
+        <div class="auth-form__field">
+          <label for="login">Логин</label>
+          <input type="text" id="login" name="login" placeholder="ivan_fit" autocomplete="username">
+          <span class="field-error" data-error-for="login"></span>
+        </div>
+
+        <div class="auth-form__field">
+          <label for="password">Пароль</label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" placeholder="Введите пароль" autocomplete="current-password">
+            <button type="button" class="toggle-password" data-toggle-for="password">Показать</button>
+          </div>
+          <span class="field-error" data-error-for="password"></span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full">Войти</button>
+        <p class="auth-form__note">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+      </form>
+
+      <p class="form-success is-hidden" id="form-success">Поля заполнены. Клиентская проверка пройдена.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Фитнес-клуб «Импульс»</p>
+    <nav class="site-footer__nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Тренировки</a>
+      <a href="register.html">Регистрация</a>
+      <a href="login.html">Вход</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>

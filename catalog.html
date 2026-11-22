@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тренировки — Импульс</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Импульс</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html" class="site-nav__link">Главная</a>
+      <a href="catalog.html" class="site-nav__link is-active">Тренировки</a>
+      <a href="register.html" class="site-nav__link">Регистрация</a>
+      <a href="login.html" class="site-nav__link">Вход</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Направления тренировок</h1>
+    <p class="page-subtitle">Выберите категорию — карточки отфильтруются автоматически.</p>
+
+    <section class="catalog-filter" aria-label="Фильтр тренировок по направлению">
+      <button type="button" class="filter-btn is-active" data-category="all">Все</button>
+      <button type="button" class="filter-btn" data-category="strength">Силовые</button>
+      <button type="button" class="filter-btn" data-category="cardio">Кардио</button>
+      <button type="button" class="filter-btn" data-category="flexibility">Гибкость</button>
+      <button type="button" class="filter-btn" data-category="group">Групповые</button>
+    </section>
+
+    <section class="catalog-grid" id="catalog-grid">
+
+      <article class="catalog-card" data-category="strength">
+        <img class="catalog-card__img"
+             src="images/strength.jpg"
+             alt="Силовой тренинг — работа со свободными весами"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">Силовой тренинг</h2>
+          <p class="catalog-card__desc">Базовая работа со свободными весами и на тренажёрах.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: любой</li>
+            <li>Длительность: 60 мин</li>
+            <li>Тренер: А. Соколов</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="catalog-card" data-category="cardio">
+        <img class="catalog-card__img"
+             src="images/cardio.jpg"
+             alt="Интервальное кардио на беговой дорожке"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">Интервальное кардио</h2>
+          <p class="catalog-card__desc">Круговые интервалы для выносливости и жиросжигания.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: средний</li>
+            <li>Длительность: 45 мин</li>
+            <li>Тренер: М. Орлова</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="catalog-card" data-category="flexibility">
+        <img class="catalog-card__img"
+             src="images/flexibility.jpg"
+             alt="Йога и растяжка в зале"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">Йога и растяжка</h2>
+          <p class="catalog-card__desc">Мягкая работа с гибкостью, дыханием и осанкой.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: начальный</li>
+            <li>Длительность: 60 мин</li>
+            <li>Тренер: Е. Ким</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="catalog-card" data-category="group">
+        <img class="catalog-card__img"
+             src="images/group.jpg"
+             alt="Функциональный групповой тренинг"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">Функциональный тренинг</h2>
+          <p class="catalog-card__desc">Групповая работа с весом тела и лёгким инвентарём.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: средний</li>
+            <li>Длительность: 50 мин</li>
+            <li>Тренер: Д. Волков</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="catalog-card" data-category="strength">
+        <img class="catalog-card__img"
+             src="images/powerlifting.jpg"
+             alt="Пауэрлифтинг — штанга в зале"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">Пауэрлифтинг</h2>
+          <p class="catalog-card__desc">Присед, жим и тяга — техника и силовой прогресс.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: продвинутый</li>
+            <li>Длительность: 90 мин</li>
+            <li>Тренер: С. Громов</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="catalog-card" data-category="group">
+        <img class="catalog-card__img"
+             src="images/hiit.jpg"
+             alt="HIIT-микс — высокоинтенсивная групповая тренировка"
+             loading="lazy">
+        <div class="catalog-card__body">
+          <h2 class="catalog-card__title">HIIT-микс</h2>
+          <p class="catalog-card__desc">Высокоинтенсивные интервалы под музыку в группе.</p>
+          <ul class="catalog-card__meta">
+            <li>Уровень: продвинутый</li>
+            <li>Длительность: 40 мин</li>
+            <li>Тренер: О. Белова</li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+
+    <p class="catalog-empty is-hidden" id="catalog-empty">По этому направлению пока нет тренировок.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Фитнес-клуб «Импульс»</p>
+    <nav class="site-footer__nav">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Тренировки</a>
+      <a href="register.html">Регистрация</a>
+      <a href="login.html">Вход</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

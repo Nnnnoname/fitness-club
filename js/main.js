@@ -1,12 +1,3 @@
-// ==========================================================
-// main.js — интерактивность сайта
-// 1) Мобильное меню (гамбургер)
-// 2) Фильтрация каталога по направлению
-// 3) Расписание на неделю (переключение дней)
-// 4) Аккордеон "Популярные направления"
-// ==========================================================
-
-// ---------- 1. Мобильное меню ----------
 const navToggle = document.getElementById('nav-toggle');
 const siteNav = document.getElementById('site-nav');
 
@@ -17,7 +8,7 @@ if (navToggle && siteNav) {
   });
 }
 
-// ---------- 2. Фильтрация каталога ----------
+
 const filterButtons = document.querySelectorAll('.filter-btn');
 const cards = document.querySelectorAll('.catalog-card');
 const emptyMessage = document.getElementById('catalog-empty');
@@ -56,7 +47,7 @@ if (filterButtons.length > 0 && cards.length > 0) {
   });
 }
 
-// ---------- 3. Расписание на неделю ----------
+
 const scheduleData = {
   mon: [
     { time: '08:00', title: 'Силовой тренинг', trainer: 'А. Соколов' },
@@ -138,7 +129,7 @@ if (scheduleDayButtons.length > 0) {
   renderSchedule('mon');
 }
 
-// ---------- 4. Аккордеон "Популярные направления" ----------
+
 const faqItems = document.querySelectorAll('.faq-item');
 
 faqItems.forEach(function (item) {
